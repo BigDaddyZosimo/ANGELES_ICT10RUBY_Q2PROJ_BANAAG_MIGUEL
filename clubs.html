@@ -22,7 +22,7 @@
             background-color: #000000;
             color: white;
         }
-        .form-control:focus, .form-select:focus, .btn:focus {
+        .form-select: focus, .btn: focus {
             box-shadow: none;
             outline: none;
         }
@@ -36,49 +36,31 @@
             <div class="navbar-nav ms-auto">
                 <a class="nav-link" href="index.html">Home (Seatwork 1)</a>
                 <a class="nav-link" href="elements.html">Element Checker</a>
-                <a class="nav-link active" href="clubs.html">Calculator (Drill 2)</a>
+                <a class="nav-link active" href="clubs.html">School Club Members</a>
                 <a class="nav-link" href="creator.html">Meet the Creator</a>
             </div>
         </div>
     </nav>
 
-    <div class="container" style="max-width: 700px;">
+    <div class="container" style="max-width: 650px;">
         <div class="card shadow-sm p-4">
-            <div class="row align-items-center">
-                <div class="col-md-7">
-                    <h2 class="fw-bold">Calculator ni Idol</h2>
-                    <p class="text-muted">Drill 2 • Enter two numbers and pick an operation</p>
+            <h2 class="fw-bold text-center mb-1">School Club Members</h2>
+            <p class="text-muted text-center mb-4">Drill 2 • Select a school club to view its official roster</p>
 
-                    <div class="mb-3">
-                        <label for="num1" class="form-label fw-bold">First number</label>
-                        <input type="number" id="num1" class="form-control">
-                    </div>
+            <div class="mb-3">
+                <label for="club_select" class="form-label fw-bold">Choose a Club:</label>
+                <select id="club_select" class="form-select">
+                    <option value="Robotics Club">Robotics Club</option>
+                    <option value="Varsity Basketball">Varsity Basketball</option>
+                    <option value="Glee Club">Glee Club</option>
+                    <option value="Science Club">Science Club</option>
+                </select>
+            </div>
 
-                    <div class="mb-3">
-                        <label class="form-label fw-bold">Select operation</label>
-                        <select id="operation" class="form-select">
-                            <option value="+">Addition (+)</option>
-                            <option value="-">Subtraction (-)</option>
-                            <option value="*">Multiplication (*)</option>
-                            <option value="/">Division (/)</option>
-                        </select>
-                    </div>
+            <button py-click="display_members" class="btn btn-custom w-100 fw-bold mb-3">Show Members</button>
 
-                    <div class="mb-3">
-                        <label for="num2" class="form-label fw-bold">Second number</label>
-                        <input type="number" id="num2" class="form-control">
-                    </div>
-
-                    <button py-click="compute" class="btn btn-custom w-100 fw-bold mb-3">COMPUTE</button>
-
-                    <div id="result" class="alert alert-secondary mb-0">
-                        Result here
-                    </div>
-                </div>
-
-                <div class="col-md-5 text-center mt-3 mt-md-0">
-                    <img src="player.png" alt="player" class="img-fluid rounded">
-                </div>
+            <div id="members_result" class="alert alert-secondary mb-0">
+                Select a club above and click the button to see the member list.
             </div>
         </div>
     </div>
@@ -86,3 +68,4 @@
     <script type="py" src="./clubs.py"></script>
 </body>
 </html>
+
