@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Showcase 2026 - Home</title>
+    <link rel="stylesheet" href="https://jsdelivr.net">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2026.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2026.7.3/core.js"></script>
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+        .navbar {
+            background-color: #1d3557;
+        }
+        .btn-custom {
+            background-color: #1d3557;
+            color: white;
+        }
+        .btn-custom:hover {
+            background-color: #000000;
+            color: white;
+        }
+        .form-control:focus, .btn:focus {
+            box-shadow: none;
+            outline: none;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark mb-5">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Student Showcase 2026</a>
+            <div class="navbar-nav ms-auto">
+                <a class="nav-link active" href="index.html">Home (Seatwork 1)</a>
+                <a class="nav-link" href="elements.html">Element Checker</a>
+                <a class="nav-link" href="clubs.html">Calculator (Drill 2)</a>
+                <a class="nav-link" href="creator.html">Meet the Creator</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container" style="max-width: 650px;">
+        <div class="card shadow-sm p-4">
+            <h2 class="fw-bold text-center mb-1">Club Member Checker</h2>
+            <p class="text-muted text-center mb-4">Seatwork 1 • Verify student club membership using Python Sets</p>
+
+            <div class="mb-3">
+                <label for="student_name" class="form-label fw-bold">Enter Student First Name:</label>
+                <input type="text" id="student_name" class="form-control" placeholder="e.g. Lara, Kenji, Sofia, Mika...">
+            </div>
+
+            <button py-click="check_member" class="btn btn-custom w-100 fw-bold mb-3">Check Membership</button>
+
+            <div id="member_result" class="alert alert-secondary mb-0">
+                Enter a name above to check their club status.
+            </div>
+        </div>
+    </div>
+
+    <script type="py" src="./index.py"></script>
+</body>
+</html>

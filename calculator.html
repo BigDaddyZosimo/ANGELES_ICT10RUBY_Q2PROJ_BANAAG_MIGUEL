@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Showcase 2026 - Drill 2</title>
+    <link rel="stylesheet" href="https://jsdelivr.net">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2026.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2026.7.3/core.js"></script>
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+        .navbar {
+            background-color: #1d3557;
+        }
+        .btn-custom {
+            background-color: #1d3557;
+            color: white;
+        }
+        .btn-custom:hover {
+            background-color: #000000;
+            color: white;
+        }
+        .form-control:focus, .form-select:focus, .btn:focus {
+            box-shadow: none;
+            outline: none;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark mb-5">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Student Showcase 2026</a>
+            <div class="navbar-nav ms-auto">
+                <a class="nav-link" href="index.html">Home (Seatwork 1)</a>
+                <a class="nav-link" href="elements.html">Element Checker</a>
+                <a class="nav-link active" href="clubs.html">Calculator (Drill 2)</a>
+                <a class="nav-link" href="creator.html">Meet the Creator</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container" style="max-width: 700px;">
+        <div class="card shadow-sm p-4">
+            <div class="row align-items-center">
+                <div class="col-md-7">
+                    <h2 class="fw-bold">Calculator ni Idol</h2>
+                    <p class="text-muted">Drill 2 • Enter two numbers and pick an operation</p>
+
+                    <div class="mb-3">
+                        <label for="num1" class="form-label fw-bold">First number</label>
+                        <input type="number" id="num1" class="form-control">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label fw-bold">Select operation</label>
+                        <select id="operation" class="form-select">
+                            <option value="+">Addition (+)</option>
+                            <option value="-">Subtraction (-)</option>
+                            <option value="*">Multiplication (*)</option>
+                            <option value="/">Division (/)</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="num2" class="form-label fw-bold">Second number</label>
+                        <input type="number" id="num2" class="form-control">
+                    </div>
+
+                    <button py-click="compute" class="btn btn-custom w-100 fw-bold mb-3">COMPUTE</button>
+
+                    <div id="result" class="alert alert-secondary mb-0">
+                        Result here
+                    </div>
+                </div>
+
+                <div class="col-md-5 text-center mt-3 mt-md-0">
+                    <img src="player.png" alt="player" class="img-fluid rounded">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script type="py" src="./clubs.py"></script>
+</body>
+</html>
